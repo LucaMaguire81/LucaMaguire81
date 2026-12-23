@@ -52,9 +52,9 @@ One project per course, 15 in total:
 
 ## In development
 
-- **Preflop Range Trainer**: a web app for practicing preflop poker ranges,
-  with spaced-repetition drills, progress stats and range import (in beta,
-  source private for now).
+- **[Preflop Range Trainer](https://github.com/LucaMaguire81/Preflop-Range-Trainer)**:
+  a web app for practicing preflop poker ranges, with spaced-repetition
+  drills, progress stats and range import (in beta).
 
 ## Contact
 
