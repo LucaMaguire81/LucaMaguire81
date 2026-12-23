@@ -1,10 +1,12 @@
 # Lucas Tavares
 
 Third-year **L.EIC (Computer Engineering)** student at **FEUP**, Porto. I am
-building a portfolio with one project per course, from first to third year:
-from low-level systems and compilers to networking, security, web and mobile.
+building a portfolio of projects that cover the topics of my degree and go
+beyond it, with a few real-world cases: from low-level systems and compilers
+to networking, security, web and mobile.
 
-Every project is open source (MIT license), with its own CI and test suite.
+All course projects are open source (MIT license), each with its own CI and
+test suite.
 
 ## Featured projects
 
