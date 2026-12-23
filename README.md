@@ -50,7 +50,14 @@ One project per course, 15 in total:
 | [Serial-Link-Protocol](https://github.com/LucaMaguire81/Serial-Link-Protocol) | Stop-and-wait data-link protocol over a serial port: framing, byte stuffing, BCC and timeout retransmissions. | C, POSIX | [![CI](https://github.com/LucaMaguire81/Serial-Link-Protocol/actions/workflows/ci.yml/badge.svg)](https://github.com/LucaMaguire81/Serial-Link-Protocol/actions/workflows/ci.yml) |
 | [Dice-and-Pixel](https://github.com/LucaMaguire81/Dice-and-Pixel) | Crowdfunding platform for independent game creators: Laravel 12, Google OAuth and Stripe payments. | Laravel 12, PostgreSQL | [![CI](https://github.com/LucaMaguire81/Dice-and-Pixel/actions/workflows/ci.yml/badge.svg)](https://github.com/LucaMaguire81/Dice-and-Pixel/actions/workflows/ci.yml) |
 
+## In development
+
+- **Preflop Range Trainer**: a web app for practicing preflop poker ranges,
+  with spaced-repetition drills, progress stats and range import (in beta,
+  source private for now).
+
 ## Contact
 
 - GitHub: [@LucaMaguire81](https://github.com/LucaMaguire81)
+- LinkedIn: [Lucas Tavares](https://www.linkedin.com/in/lucas-tavares-a6b765276/)
 - Email: lucasalsitavares81@gmail.com
